@@ -9,7 +9,7 @@
 
 [![NEKOVA](https://img.shields.io/badge/NEKOVA-Language-blueviolet?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA)
 [![PyPI](https://img.shields.io/pypi/v/nekova-lang?style=for-the-badge&color=blue)](https://pypi.org/project/nekova-lang)
-[![Tests](https://img.shields.io/badge/Tests-1203%20passing-brightgreen?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA)
+[![Tests](https://img.shields.io/badge/Tests-1226%20passing-brightgreen?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA)
 [![License](https://img.shields.io/badge/License-BUSL--1.1-yellow?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA/blob/main/LICENSE)
 
 </div>
@@ -56,6 +56,7 @@ every 1 day:
 | Built-in testing | `import pytest` | `test "it works": expect ...` |
 | AI/network retries | Manual try/except loops | `retry 3 times with exponential backoff:` |
 | Reusable prompts | String templates + f-strings | `prompt summarize(text, style="casual"):` |
+| Transformation chains | Nested function calls | `data \|> parse() \|> filter() \|> sort()` |
 
 ### What's shipped
 
@@ -63,6 +64,7 @@ every 1 day:
 - **AI-native keywords** — `think`, `speak`, `listen`, `imagine`, `shape`, `watch`, `every`
 - **`prompt` blocks** — named, composable, typed prompt definitions, called via `think` (Phase 21)
 - **`retry` / `fallback`** — first-class resilience for AI and network calls, with configurable backoff (Phase 21)
+- **`observe` telemetry, `mock think` in tests, `\|>` pipe operator** (Phase 22)
 - **Multi-provider AI** — Anthropic, OpenAI, Gemini — auto-detected, no configuration
 - **Built-in database** — SQLite native, accessible via the `database` stdlib module
 - **Web server** — `route`, `serve` as language keywords
@@ -74,8 +76,8 @@ every 1 day:
 - **Formatter & checker** — `nekova fmt`, `nekova check`
 - **Package manager** — `nekova install`, `nekova search`
 - **REPL** — `nekova repl`
-- **VS Code extension** — published on the marketplace, with a branded "NEKOVA Dark" color theme (pepper-red and gold), a custom `.nk` file icon, syntax highlighting, and snippets
-- **1,203 tests** — across 22 development phases, all passing
+- **VS Code extension** — published on the marketplace, with a branded "NEKOVA Dark" color theme (green/white/grey — true red is reserved exclusively for errors, so diagnostics stay visually distinct from ordinary syntax), a custom `.nk` file icon, syntax highlighting, and 65 snippets
+- **1,226 tests** — across 25 development phases, all passing
 
 ### Install
 
@@ -101,10 +103,18 @@ Licensed under **BUSL-1.1** — free for personal use, learning, and commercial 
 | 19b | ✅ Done | 38 bugs fixed, self-hosting blockers cleared |
 | 20 | ✅ Done | **Self-hosting begins** — NEKOVA lexer written in NEKOVA, verified against the Python reference |
 | 21 | ✅ Done | `prompt` blocks, `retry`/`fallback` |
-| 22 | 🔄 Next | `observe` telemetry, `mock think` in tests, `\|>` pipe operator, enforced types |
-| 23 | 📋 Planned | Polish — inline errors, destructuring, docstrings |
-| 24 | 📋 Planned | NEKOVA parser written in NEKOVA — v2.0 milestone |
-| 27 | 🎯 Goal | Full self-hosting — NEKOVA interpreter written in NEKOVA — v3.0 |
+| 22 | ✅ Done | `observe` telemetry, `mock think` in tests, `\|>` pipe operator |
+| 23 | 🔄 Next | Correctness & Trust — accurate recursion errors, labeled mock AI responses, type-mismatch errors, near-miss variable suggestions, a real semver policy |
+| 24 | 📋 Planned | Language completeness II — destructuring, optional types, enums, `const`, spread, named args |
+| 25 | 📋 Planned | AI-native differentiators II — cost tracking, `think as <shape>`, `converse` blocks |
+| 26 | 📋 Planned | Developer experience — Language Server Protocol, multi-error parser recovery |
+| 26b | 📋 Planned | Education layer — `nekova learn`, `nekova explain`, classroom mode |
+| 27 | 📋 Planned | NEKOVA parser written in NEKOVA — v2.0 milestone |
+| 31 | 🎯 Goal | Full self-hosting — NEKOVA interpreter written in NEKOVA — v3.0 |
+
+Phases 23–26b are scoped directly from external feedback on live use — see
+[`ROADMAP.md`](https://github.com/kinghenesey/NEKOVA/blob/main/ROADMAP.md)
+for full detail on each.
 
 **Long term:** NEKOVA Game Engine, WASM compilation.
 
