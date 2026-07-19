@@ -5,11 +5,11 @@
 ### Creator of the **NEKOVA Programming Language**
 ### Software Developer · Nigeria 🇳🇬
 
-*"Building the next generation of AI-native software development."*
+*Building the language the AI era deserves.*
 
 [![NEKOVA](https://img.shields.io/badge/NEKOVA-Language-blueviolet?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA)
 [![PyPI](https://img.shields.io/pypi/v/nekova-lang?style=for-the-badge&color=blue)](https://pypi.org/project/nekova-lang)
-[![Tests](https://img.shields.io/badge/Tests-1226%20passing-brightgreen?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA)
+[![Downloads](https://img.shields.io/pypi/dm/nekova-lang?style=for-the-badge&color=success)](https://pypi.org/project/nekova-lang)
 [![License](https://img.shields.io/badge/License-BUSL--1.1-yellow?style=for-the-badge)](https://github.com/kinghenesey/NEKOVA/blob/main/LICENSE)
 
 </div>
@@ -18,17 +18,15 @@
 
 ## Who I Am
 
-I'm **Emmanuel King Christopher**, a 21-year-old software developer from Nigeria and the creator of **NEKOVA** — an AI-native programming language I started building shortly after I started learning to code, in October 2025.
+I'm **Emmanuel King Christopher**, a yooung software developer from Nigeria and the creator of **NEKOVA** — an AI-native programming language.
 
-I didn't build NEKOVA to learn. I built it because I watched people drop out of programming because the tools were too hard — and because no existing language treated AI as a first-class citizen. Every language made you import AI as a library. I made it a keyword.
-
-I believe the era of AI deserves a language built for it from the ground up.
+I started building it shortly after I started learning to code, in October 2025 and started to push my work to Github in june 2026 — not to learn, but because I watched people around me drop out of programming when the tools got hard, and because every language I saw treated AI as something you import, not something the language actually speaks. NEKOVA is my answer to both problems: a language simple enough to teach with, and native enough to AI that there's no SDK standing between an idea and working code.
 
 ---
 
 ## 🌌 NEKOVA — AI-Native Programming Language
 
-NEKOVA is the world's first programming language where AI is **syntax**, not a library.
+NEKOVA is built on one belief: **AI should be a keyword, not a library.**
 
 ```nekova
 # This is valid NEKOVA. No imports. No boilerplate. No setup.
@@ -43,41 +41,31 @@ every 1 day:
     think "Give {name} encouragement based on: {mood}" as text
 ```
 
-### What makes NEKOVA different
+### Why NEKOVA, and not the alternative
 
-| Feature | Python | NEKOVA |
+| Task | Everywhere else | NEKOVA |
 |---|---|---|
-| AI calls | `import anthropic` + 10 lines | `think "..." as text` |
-| Text to speech | `import pyttsx3` + setup | `speak "Hello"` |
-| Scheduling | `import schedule` + boilerplate | `every 5 minutes:` |
-| Image generation | `import openai` + 15 lines | `imagine "a sunset"` |
-| Data validation | `import pydantic` + class | `shape User: name str` |
-| Isolated execution | No native support | `sandbox strict:` |
+| Call an AI model | `import anthropic` + client setup + parsing | `think "..." as text` |
+| Text to speech | `import pyttsx3` + engine config | `speak "Hello"` |
+| Scheduled jobs | `import schedule` + a run loop | `every 5 minutes:` |
+| Image generation | `import openai` + request boilerplate | `imagine "a sunset"` |
+| Data validation | `import pydantic` + a class | `shape User: name str` |
+| Isolated/untrusted execution | No native language support | `sandbox strict:` |
 | Built-in testing | `import pytest` | `test "it works": expect ...` |
-| AI/network retries | Manual try/except loops | `retry 3 times with exponential backoff:` |
-| Reusable prompts | String templates + f-strings | `prompt summarize(text, style="casual"):` |
+| AI/network retries | Hand-rolled try/except loops | `retry 3 times with exponential backoff:` |
+| Reusable prompts | String templates and f-strings | `prompt summarize(text, style="casual"):` |
 | Transformation chains | Nested function calls | `data \|> parse() \|> filter() \|> sort()` |
 
-### What's shipped
+Every row on the right is a language keyword. Every row on the left is a dependency you have to find, install, configure, and keep updated. That gap is the entire thesis of NEKOVA.
 
-- **Complete pipeline** — Lexer → Parser (AST) → Interpreter, written from scratch
-- **AI-native keywords** — `think`, `speak`, `listen`, `imagine`, `shape`, `watch`, `every`
-- **`prompt` blocks** — named, composable, typed prompt definitions, called via `think` (Phase 21)
-- **`retry` / `fallback`** — first-class resilience for AI and network calls, with configurable backoff (Phase 21)
-- **`observe` telemetry, `mock think` in tests, `\|>` pipe operator** (Phase 22)
-- **Multi-provider AI** — Anthropic, OpenAI, Gemini — auto-detected, no configuration
-- **Built-in database** — SQLite native, accessible via the `database` stdlib module
-- **Web server** — `route`, `serve` as language keywords
-- **Class system** — inheritance, `self`, `init`, decorators, generators, typed tasks
-- **Custom error types** — `error NetworkError: message str, code int`
-- **Standard library written in NEKOVA** — `math.nk`, `string.nk`, `date.nk`, `file.nk`
-- **NEKOVA Sandbox** — isolated execution, resource limits, violation tracking, security API
-- **Self-hosting: lexer shipped** — the NEKOVA lexer is written in NEKOVA itself (`lexer.nk`), verified token-for-token identical to the Python reference lexer, including tokenizing its own 3,666-token source (Phase 20)
-- **Formatter & checker** — `nekova fmt`, `nekova check`
-- **Package manager** — `nekova install`, `nekova search`
-- **REPL** — `nekova repl`
-- **VS Code extension** — published on the marketplace, with a branded "NEKOVA Dark" color theme (green/white/grey — true red is reserved exclusively for errors, so diagnostics stay visually distinct from ordinary syntax), a custom `.nk` file icon, syntax highlighting, and 65 snippets
-- **1,226 tests** — across 25 development phases, all passing
+### What that looks like in practice
+
+- **AI-native from the ground up** — `think`, `speak`, `listen`, `imagine`, `shape`, `watch`, `every` aren't stdlib functions, they're grammar.
+- **Multi-provider AI, zero configuration** — Anthropic, OpenAI, and Gemini are auto-detected; switch providers without touching your code.
+- **Reliability built in, not bolted on** — `retry`/`fallback` blocks, `observe` telemetry, and `mock think` for testing are first-class language constructs, not patterns you have to invent yourself.
+- **A real database, a real web server, in the language itself** — SQLite and HTTP routing (`route`, `serve`) with no framework to learn first.
+- **Security as a language feature** — `sandbox strict:` gives isolated, resource-limited execution of untrusted code, natively.
+- **Self-hosting, in progress** — NEKOVA's own lexer is written in NEKOVA, and verified token-for-token identical against the reference implementation, including tokenizing its own source. Very few languages — let alone a language built by one person — ever reach the point of writing themselves.
 
 ### Install
 
@@ -90,33 +78,30 @@ Licensed under **BUSL-1.1** — free for personal use, learning, and commercial 
 
 ---
 
-## 🗺️ Roadmap
+## ⚡ Where NEKOVA Is Headed
 
-| Phase | Status | What |
-|---|---|---|
-| 1–14 | ✅ Done | Core language, AI primitives, web, classes, packages |
-| 15 | ✅ Done | Stability — `in`/`not in`, `//`, `range()`, slicing, builtins |
-| 16 | ✅ Done | `speak`, `listen`, `every`, `test`/`expect`, `imagine`, `shape`, `watch` |
-| 17 | ✅ Done | Decorators, typed tasks, custom error types |
-| 18 | ✅ Done | Standard library written in NEKOVA |
-| 19 | ✅ Done | NEKOVA Sandbox — isolated execution environment |
-| 19b | ✅ Done | 38 bugs fixed, self-hosting blockers cleared |
-| 20 | ✅ Done | **Self-hosting begins** — NEKOVA lexer written in NEKOVA, verified against the Python reference |
-| 21 | ✅ Done | `prompt` blocks, `retry`/`fallback` |
-| 22 | ✅ Done | `observe` telemetry, `mock think` in tests, `\|>` pipe operator |
-| 23 | 🔄 Next | Correctness & Trust — accurate recursion errors, labeled mock AI responses, type-mismatch errors, near-miss variable suggestions, a real semver policy |
-| 24 | 📋 Planned | Language completeness II — destructuring, optional types, enums, `const`, spread, named args |
-| 25 | 📋 Planned | AI-native differentiators II — cost tracking, `think as <shape>`, `converse` blocks |
-| 26 | 📋 Planned | Developer experience — Language Server Protocol, multi-error parser recovery |
-| 26b | 📋 Planned | Education layer — `nekova learn`, `nekova explain`, classroom mode |
-| 27 | 📋 Planned | NEKOVA parser written in NEKOVA — v2.0 milestone |
-| 31 | 🎯 Goal | Full self-hosting — NEKOVA interpreter written in NEKOVA — v3.0 |
+The comparison above is where NEKOVA already beats the alternative. The direction is to make that gap wider, not just deeper:
 
-Phases 23–26b are scoped directly from external feedback on live use — see
-[`ROADMAP.md`](https://github.com/kinghenesey/NEKOVA/blob/main/ROADMAP.md)
-for full detail on each.
+- **Agent-building as the easiest entry point in any language** — tool definitions with zero boilerplate, multi-agent composition as syntax, and safety limits (capability scoping, budgets, turn limits) as defaults instead of something a developer has to remember to add.
+- **Hallucination mitigation as a measurable, honest feature** — grounded citation-checking, verify-and-retry, and cross-model consensus, exposed as real signals a developer can act on, not a false promise that hallucination goes away.
+- **Full self-hosting** — the parser and interpreter, written in NEKOVA itself, completing what the lexer already started.
+- **An education layer** — because that's where NEKOVA came from, and it's staying part of where it's going.
 
-**Long term:** NEKOVA Game Engine, WASM compilation.
+Full technical roadmap, versioned and dated: **[ROADMAP.md →](https://github.com/kinghenesey/NEKOVA/blob/main/ROADMAP.md)**
+
+---
+
+## 🔥 Active Development
+
+NEKOVA isn't a project I built once and left. It ships continuously, and every release note is public in the repo — real fixes, dated, with the reasoning behind them, not a marketing changelog.
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=kinghenesey&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kinghenesey&theme=tokyo-night"/>
+</p>
 
 ---
 
@@ -135,14 +120,6 @@ React · Node.js · REST APIs · SQLite · Git · GitHub
 <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=kinghenesey&show_icons=true&theme=tokyonight&hide_border=true"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinghenesey&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=kinghenesey&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kinghenesey&theme=tokyo-night"/>
 </p>
 
 ---
