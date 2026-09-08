@@ -2,8 +2,8 @@
 
 # Emmanuel King Christopher
 
-### Creator of the **NEKOVA Programming Language**
-### Software Developer · Nigeria 🇳🇬
+### Creator of **NEKOVA** · Building **Devnity**
+### Software Developer · Game Systems & Backend · Nigeria 🇳🇬
 
 *Building the language the AI era deserves.*
 
@@ -18,13 +18,17 @@
 
 ## Who I Am
 
-I'm **Emmanuel King Christopher**, a yooung software developer from Nigeria and the creator of **NEKOVA** — an AI-native programming language.
+I'm **Emmanuel King Christopher**, a software developer and student based in Nigeria. I'm the creator of **NEKOVA**, an AI-native programming language, and I'm currently building my second core project, **Devnity**.
 
-I started building it shortly after I started learning to code, in October 2025 and started to push my work to Github in june 2026 — not to learn, but because I watched people around me drop out of programming when the tools got hard, and because every language I saw treated AI as something you import, not something the language actually speaks. NEKOVA is my answer to both problems: a language simple enough to teach with, and native enough to AI that there's no SDK standing between an idea and working code.
+I started NEKOVA shortly after I began learning to code, because I watched people around me drop out of programming when the tools got hard, and because every language I saw treated AI as something you import, not something the language actually speaks. NEKOVA is my answer to both problems: a language simple enough to teach with, and native enough to AI that there's no SDK standing between an idea and working code.
+
+Alongside language design, I write game scripts and design game engine systems — I handle backend and systems architecture for games; frontend is not my area.
 
 ---
 
 ## 🌌 NEKOVA — AI-Native Programming Language
+
+**Shipped and available now.** NEKOVA is live on PyPI and ready to install and use today.
 
 NEKOVA is built on one belief: **AI should be a keyword, not a library.**
 
@@ -65,7 +69,7 @@ Every row on the right is a language keyword. Every row on the left is a depende
 - **Reliability built in, not bolted on** — `retry`/`fallback` blocks, `observe` telemetry, and `mock think` for testing are first-class language constructs, not patterns you have to invent yourself.
 - **A real database, a real web server, in the language itself** — SQLite and HTTP routing (`route`, `serve`) with no framework to learn first.
 - **Security as a language feature** — `sandbox strict:` gives isolated, resource-limited execution of untrusted code, natively.
-- **Self-hosting, in progress** — NEKOVA's own lexer is written in NEKOVA, and verified token-for-token identical against the reference implementation, including tokenizing its own source. Very few languages — let alone a language built by one person — ever reach the point of writing themselves.
+- **Self-hosting, in progress** — NEKOVA's own lexer is written in NEKOVA, verified token-for-token identical against the reference implementation, including tokenizing its own source.
 
 ### Install
 
@@ -78,12 +82,16 @@ Licensed under **BUSL-1.1** — free for personal use, learning, and commercial 
 
 ---
 
+## 🛠️ Devnity
+
+My second core project, currently in active development. More details coming as it takes shape.
+
+---
+
 ## ⚡ Where NEKOVA Is Headed
 
-The comparison above is where NEKOVA already beats the alternative. The direction is to make that gap wider, not just deeper:
-
-- **Agent-building as the easiest entry point in any language** — tool definitions with zero boilerplate, multi-agent composition as syntax, and safety limits (capability scoping, budgets, turn limits) as defaults instead of something a developer has to remember to add.
-- **Hallucination mitigation as a measurable, honest feature** — grounded citation-checking, verify-and-retry, and cross-model consensus, exposed as real signals a developer can act on, not a false promise that hallucination goes away.
+- **Agent-building as the easiest entry point in any language** — tool definitions with zero boilerplate, multi-agent composition as syntax, and safety limits (capability scoping, budgets, turn limits) as defaults.
+- **Hallucination mitigation as a measurable, honest feature** — grounded citation-checking, verify-and-retry, and cross-model consensus, exposed as real signals a developer can act on.
 - **Full self-hosting** — the parser and interpreter, written in NEKOVA itself, completing what the lexer already started.
 - **An education layer** — because that's where NEKOVA came from, and it's staying part of where it's going.
 
@@ -91,24 +99,25 @@ Full technical roadmap, versioned and dated: **[ROADMAP.md →](https://github.c
 
 ---
 
-## 🔥 Active Development
+## 🎮 Game Systems
 
-NEKOVA isn't a project I built once and left. It ships continuously, and every release note is public in the repo — real fixes, dated, with the reasoning behind them, not a marketing changelog.
+I write game scripts and design engine-level systems — backend logic, game state, and systems architecture. I'm not a frontend/UI developer, and I focus my work where it plays to that strength.
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=kinghenesey&theme=tokyonight&hide_border=true"/>
-</p>
+---
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kinghenesey&theme=tokyo-night"/>
-</p>
+## 🏆 Tech Events
+
+I've participated in **Kaggle** competitions, **Major League Hacking** events, and local hackathons across Nigeria.
 
 ---
 
 ## 💻 Tech Stack
 
-**Languages I work in:**
-Python · JavaScript · TypeScript · Java · SQL · NEKOVA (creator)
+**Core:**
+Python · NEKOVA (creator) · LLMs & AI application development
+
+**Also work in:**
+JavaScript · TypeScript · Java · SQL
 
 **Technologies:**
 React · Node.js · REST APIs · SQLite · Git · GitHub
@@ -122,17 +131,34 @@ React · Node.js · REST APIs · SQLite · Git · GitHub
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinghenesey&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=kinghenesey&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kinghenesey&theme=tokyo-night"/>
+</p>
+
 ---
 
-## 🤝 Connect
+## 🤝 Work With Me
+
+I'm open to **remote work**, and open to **relocating or traveling** for the right opportunity.
 
 I'm interested in:
 - Programming language design and compiler engineering
+- Game backend systems, engine architecture, and game scripting
 - AI-native developer tooling
+- Building with AI / LLM application development
 - Open source collaboration
-- Backend systems and architecture
 
-If you're building something interesting in AI, compilers, or developer tools — reach out.
+**Get in touch:**
+- 📧 Email: [emmanuelkingchris@gmail.com](mailto:emmanuelkingchris@gmail.com)
+- 💼 LinkedIn: [emmanuel-christopher-1932943a4](https://www.linkedin.com/in/emmanuel-christopher-1932943a4)
+- 🐙 GitHub: [@kinghenesey](https://github.com/kinghenesey)
+- ✍️ Dev.to: [@kinghenesey](https://dev.to/kinghenesey)
+- 𝕏 X: [@kinghenesey](https://x.com/kinghenesey)
+- 💼 Fiverr: [@ekingchris](https://www.fiverr.com/ekingchris)
 
 ---
 
@@ -140,7 +166,7 @@ If you're building something interesting in AI, compilers, or developer tools �
 
 > *"Great software begins with great tools. Great tools begin with great ideas."*
 
-**Building NEKOVA** — the language the AI era deserves.
+**Building NEKOVA. Building Devnity.**
 
 ⭐ Star [NEKOVA](https://github.com/kinghenesey/NEKOVA) if the idea resonates.
 
